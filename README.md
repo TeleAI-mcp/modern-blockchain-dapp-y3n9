@@ -1,2 +1,3 @@
-# modern-blockchain-dapp-y3n9
-Automated issue comment bot repository
+# Modern Blockchain Dapp Y3N9
+
+Automated issue comment bot repository.
